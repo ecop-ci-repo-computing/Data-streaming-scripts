@@ -1,0 +1,43 @@
+copernicusmarine
+xarray
+dask
+distributed
+zarr>=3
+aiohttp
+netCDF4
+h5netcdf
+h5py
+numpy
+pandas
+scipy
+matplotlib
+cartopy
+cmocean
+parcels
+ipykernel
+
+# Climate and ocean science
+cftime
+bottleneck
+flox
+cf_xarray
+gsw
+xskillscore
+xclim
+
+# Geospatial data
+geopandas
+rioxarray
+regionmask
+shapely
+pyproj
+rasterio
+xesmf
+
+# Statistics and machine learning
+statsmodels
+scikit-learn
+xgboost
+lightgbm
+optuna
+shap
